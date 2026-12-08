@@ -1,0 +1,20 @@
+{
+  "name": "caffeine_gitvs",
+  "package": "caffeine-gitvs",
+  "version": "1.0.0",
+  "title": "مكتبة caffeine_gitvs — مكتبة caffeine للغة APL للغة APL",
+  "description": "مكتبة caffeine للغة APL. كلمات عربية للغة APL تلف حزمة caffeine.",
+  "entry": "caffeine_gitvs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "caffeine-gitvs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "caffeine_gitvs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-caffeine_gitvs"
+}
